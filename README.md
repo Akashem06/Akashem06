@@ -11,4 +11,6 @@ into operating systems, bootloaders, firmware security, rust → wasm, and compu
 - [How Solenoid Valves Can Sense Themselves](https://aryankashem.substack.com/p/how-solenoid-valves-can-sense-themselves)
 - [Why Does the Isle of Skye Look Like Another Planet?](https://aryankashem.substack.com/p/why-does-the-isle-of-skye-look-like)
 
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Akashem06&theme=default" width="100%" />
+
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Akashem06&theme=default" height="170" /> <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Akashem06&theme=default" height="170" />
